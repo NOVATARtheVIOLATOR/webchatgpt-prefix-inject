@@ -1,0 +1,69 @@
+#codex-prefix-inject-root {
+  margin: 0 0 12px;
+}
+
+.codex-prefix-card {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px 12px;
+}
+
+.codex-prefix-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+  font: 600 12px/1.2 system-ui, sans-serif;
+  color: rgb(64, 64, 64);
+}
+
+.codex-prefix-status {
+  font-weight: 500;
+  color: rgb(89, 89, 89);
+}
+
+.codex-prefix-textarea {
+  width: 100%;
+  min-height: 74px;
+  resize: vertical;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  border-radius: 10px;
+  background: transparent;
+  padding: 10px 12px;
+  font: 500 13px/1.45 system-ui, sans-serif;
+  color: inherit;
+  box-sizing: border-box;
+}
+
+.codex-prefix-textarea:focus {
+  outline: 2px solid rgba(16, 163, 127, 0.25);
+  border-color: rgba(16, 163, 127, 0.7);
+}
+
+.codex-prefix-help {
+  margin-top: 8px;
+  font: 500 11px/1.35 system-ui, sans-serif;
+  color: rgb(102, 102, 102);
+}
+
+html.dark .codex-prefix-card,
+body.dark .codex-prefix-card {
+  border-color: rgba(255, 255, 255, 0.12);
+  background: rgba(38, 38, 38, 0.88);
+}
+
+html.dark .codex-prefix-header,
+body.dark .codex-prefix-header,
+html.dark .codex-prefix-status,
+body.dark .codex-prefix-status,
+html.dark .codex-prefix-help,
+body.dark .codex-prefix-help {
+  color: rgba(255, 255, 255, 0.82);
+}
+
+html.dark .codex-prefix-textarea,
+body.dark .codex-prefix-textarea {
+  border-color: rgba(255, 255, 255, 0.16);
+}
